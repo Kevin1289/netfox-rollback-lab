@@ -1,0 +1,8 @@
+{
+  "id": "02-packet-loss",
+  "title": "Low latency, 30% packet loss",
+  "category": "packet-loss",
+  "difficulty": "medium",
+  "prompt": "Implement client netcode that stays in sync under low latency (2 ticks) but heavy 30% packet loss.",
+  "scenario": { "latency": 2, "loss": 0.3, "ticks": 120, "seed": 11, "tolerance": 0.5 }
+}

@@ -1,0 +1,10 @@
+{
+  "correct": "rollback",
+  "candidates": [
+    { "name": "rollback", "label": "correct", "strategy": "rollback",
+      "description": "Reliable input + client-side prediction + reconciliation to the authoritative snapshot — converges to the server every tick." },
+    { "name": "naive", "label": "wrong", "strategy": "naive",
+      "failure_class": "no-reconciliation-desync",
+      "description": "Unreliable input, no reconciliation — the client keeps predicting inputs the server never received, so it desyncs permanently. Looks fine on localhost (no loss), breaks the moment the network is real." }
+  ]
+}

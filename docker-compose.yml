@@ -1,0 +1,12 @@
+name: netfox-rollback-lab
+
+services:
+  worker:
+    build:
+      context: .
+      dockerfile: infra/worker/Dockerfile
+    volumes:
+      - .:/app
+    working_dir: /app
+    environment:
+      PYTHONPATH: /app

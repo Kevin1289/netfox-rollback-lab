@@ -1,0 +1,10 @@
+{
+  "correct": "rollback",
+  "candidates": [
+    { "name": "rollback", "label": "correct", "strategy": "rollback",
+      "description": "Prediction + reconciliation absorb even 10 ticks of latency; the client converges to the server each snapshot." },
+    { "name": "naive", "label": "wrong", "strategy": "naive",
+      "failure_class": "no-reconciliation-desync",
+      "description": "Without reconciliation the error from lost inputs accumulates over the long session — a growing, permanent desync." }
+  ]
+}

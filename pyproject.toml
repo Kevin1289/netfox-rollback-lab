@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rollbacklab"
+version = "0.1.0"
+description = "netfox-rollback-lab: a deterministic rollback-vs-naive netcode desync benchmark — proves that AI's localhost-only netcode desyncs under latency/loss, with an interactive in-browser demo."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+rollbacklab = "rollbacklab.cli:main"
+
+[tool.setuptools]
+packages = ["rollbacklab", "rollbacklab.verifiers"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

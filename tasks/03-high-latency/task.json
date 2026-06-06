@@ -1,0 +1,8 @@
+{
+  "id": "03-high-latency",
+  "title": "10-tick latency + 15% packet loss",
+  "category": "combined",
+  "difficulty": "hard",
+  "prompt": "Implement client netcode that stays in sync under heavy 10-tick latency and 15% packet loss over a longer session.",
+  "scenario": { "latency": 10, "loss": 0.15, "ticks": 150, "seed": 5, "tolerance": 0.5 }
+}

@@ -1,0 +1,10 @@
+{
+  "correct": "rollback",
+  "candidates": [
+    { "name": "rollback", "label": "correct", "strategy": "rollback",
+      "description": "Reliable input resending + reconciliation keeps the client locked to the server despite heavy loss." },
+    { "name": "naive", "label": "wrong", "strategy": "naive",
+      "failure_class": "no-reconciliation-desync",
+      "description": "Drops 30% of inputs with no resend or reconciliation — the client and server diverge badly." }
+  ]
+}
